@@ -4,31 +4,28 @@ import com.george.model.JobMatch;
 import java.util.List;
 
 public class JobMatchResponse {
+
     private List<JobMatch> matches;
-    private Integer totalMatches;
-    
+    private int totalMatches;
+
     public JobMatchResponse() {}
-    
+
     public JobMatchResponse(List<JobMatch> matches) {
         this.matches = matches;
         this.totalMatches = matches != null ? matches.size() : 0;
     }
-    
+
     public List<JobMatch> getMatches() {
         return matches;
     }
-    
+
     public void setMatches(List<JobMatch> matches) {
         this.matches = matches;
         this.totalMatches = matches != null ? matches.size() : 0;
     }
-    
-    public Integer getTotalMatches() {
+
+    public int getTotalMatches() {
         return totalMatches;
-    }
-    
-    public void setTotalMatches(Integer totalMatches) {
-        this.totalMatches = totalMatches;
     }
 }
 
