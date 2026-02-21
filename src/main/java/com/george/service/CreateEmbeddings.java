@@ -6,7 +6,6 @@ import com.george.exception.ErrorCode;
 import com.george.model.Post;
 import com.george.model.PostRepository;
 import com.george.service.api.EmbeddingProvider;
-import com.george.service.PostDocumentConverter;
 import com.mongodb.MongoException;
 import com.mongodb.client.MongoClient;
 import com.mongodb.client.MongoCollection;
